@@ -14,11 +14,15 @@ redirect_from:
 * Integrated MSc. in Neuroscience, University of Bristol, 2014 - 2018
 
 ## Work Experience
+* **2026: Postdoctoral Data Scientist** 
+  * Queen Mary University London, UK
+  * Rare and complex cardiovascular disease. 
+    
 * **2025: Research Assistant** 
   * University of Leeds, UK
   * Develop a resource centre prototype. 
   * [Project](https://edihubplus.ac.uk/)
-  * 
+    
 * **2022: Data Science Intern** 
   * NHS England, UK
   * Develop a reusable pipeline to analyse textual survey data, centred on structural topic modelling. 
